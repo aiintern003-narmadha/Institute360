@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Institute 360</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside id="side">
+  <div class="sh"><div class="brand">Institute 360</div><button class="ic" id="sq" title="Search chats" aria-label="Search chats">🔍</button></div>
+  <div class="srch" id="srch" hidden><input id="q" placeholder="Search chats…"></div>
+  <nav id="nav">
+    <button data-v="images"><span>🖼️</span>Images</button>
+    <button data-v="library"><span>📚</span>Library</button>
+    <button data-v="customize"><span>🎛️</span>Customize</button>
+    <button data-v="projects"><span>📁</span>Projects</button>
+    <button data-v="assistants"><span>🧭</span>Assistants</button>
+    <button data-v="plugins"><span>🔌</span>Plugins</button>
+  </nav>
+  <div class="hl">Recent chats</div>
+  <div class="hist" id="hist"></div>
+  <div class="sf"><button class="newc" id="newc">✎ Chat</button><button class="me" id="me" title="Customize">SU</button></div>
+</aside>
+<main>
+  <header>
+    <button class="menu" id="menu" aria-label="Menu">☰</button>
+    <h1 id="title">New chat</h1><span class="tag" id="atag"></span><span class="tag" id="ptag" hidden></span>
+    <div class="sp"></div><button class="btn sm" id="exp" title="Export chat as Markdown">⤓ <span class="l">Export</span></button><div class="online"><i></i><span>AI assistant online</span></div>
+  </header>
+  <div class="body">
+    <section id="chatv" class="home">
+      <div id="feed"><div class="in"><p class="greet" id="greet"></p><h2 class="hero">What can I help with today?</h2><div class="wrap" id="wrap"></div></div></div>
+      <div class="in">
+        <div class="sugg" id="sugg">
+          <button data-p="Create an image of ">🎨 Create image</button><button data-p="Summarize this text: ">📝 Summarize text</button><button data-p="Brainstorm ideas for ">💡 Brainstorm</button><button data-p="Help me analyze this data: ">📊 Analyze data</button><button data-p="Write code to ">💻 Write code</button>
+        </div>
+        <div class="box">
+        <div class="pend" id="pend"></div>
+        <textarea id="in" rows="1" maxlength="4000" placeholder="Message Institute 360…" aria-label="Message"></textarea>
+        <div class="row">
+          <button class="rb" id="att" title="Attach file" aria-label="Attach file">📎</button><button class="rb" id="imgb" title="Add image" aria-label="Add image">🖼️</button>
+          <div class="modes" id="modes"><button data-m="search" title="Search the web">🌐 <span class="l">Search</span></button><button data-m="reason" title="Think step by step">🧠 <span class="l">Reason</span></button><button data-m="image" title="Create an image">🎨 <span class="l">Create image</span></button></div>
+          <div class="sp"></div><span class="cnt" id="cnt"></span>
+          <select id="model" aria-label="Model"><option>Institute 360 Pro</option><option>Institute 360 Fast</option></select>
+          <button class="rb" id="mic" title="Voice input" aria-label="Voice input">🎙️</button><button class="rb" id="send" disabled aria-label="Send">↑</button>
+        </div>
+      </div><p class="note">Institute 360 can make mistakes. Check important information.</p></div>
+    </section>
+    <section id="panel" hidden><div class="pi"><div class="ph"><div><h2 id="pt"></h2><p id="ps"></p></div><div id="pa"></div></div><div id="pb"></div></div></section>
+  </div>
+</main>
+</div>
+<input type="file" id="file" hidden multiple><input type="file" id="imgf" accept="image/*" hidden multiple>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

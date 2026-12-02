@@ -1,0 +1,11 @@
+{
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "embedding-test/**",
+    "rag-docs/**",
+    "qdrant_data/**",
+    "institute360-api/**",
+    "workflow/**"
+  ]
+}
